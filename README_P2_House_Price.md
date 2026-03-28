@@ -8,8 +8,7 @@ the famous Kaggle "House Prices: Advanced Regression Techniques" competition
 and covers the complete data science workflow — EDA, cleaning, feature
 engineering, model training, and evaluation.
 
-**Difficulty:** Intermediate
-**Time:** 4–5 days
+
 **Tools:** Python, Pandas, Seaborn, Scikit-learn
 **No external dataset needed** — data is generated inside the script
 
